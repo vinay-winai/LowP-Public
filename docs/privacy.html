@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — BestBag</title>
+  <style>
+    :root { --bg: #F8FAFC; --card: #FFFFFF; --text: #0F172A; --muted: #475569; --border: #E2E8F0; --accent: #246342; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 24px 16px 48px; }
+    main { max-width: 720px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 28px 24px; }
+    h1 { margin: 0 0 6px; font-size: 28px; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 24px; }
+    h2 { margin: 24px 0 8px; font-size: 18px; }
+    p, li { color: #334155; }
+    ul { padding-left: 20px; }
+    code { background: #F1F5F9; padding: 2px 6px; border-radius: 5px; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy for BestBag</h1>
+    <p class="meta">Android app (<code>com.vinaywinai.bestbag</code>) &amp; BestBag Chrome Extension · Last updated: November 26, 2026</p>
+
+    <h2>1. Overview &amp; Zero Data Collection</h2>
+    <p><strong>BestBag</strong> is an on-device grocery and retail price comparison tool. BestBag does not operate backend servers, does not require a BestBag account, does not contain third-party advertising SDKs, and does not collect, sell, or share your personal data with the developer or third parties.</p>
+
+    <h2>2. Data Stored Locally on Your Device</h2>
+    <p>All preferences and history stay strictly inside your device's local storage (Android <code>AsyncStorage</code> or Chrome's <code>chrome.storage.local</code>):</p>
+    <ul>
+      <li>Recent search terms (kept locally for autocomplete suggestions)</li>
+      <li>Saved store collections ("packs"), card discount percentages, cashback milestones, and comparison baskets</li>
+      <li>Your delivery PIN code preferences and per-store sign-in status indicators</li>
+    </ul>
+    <p>On Android, cloud/ADB backup is disabled (<code>allowBackup="false"</code>) so locally stored data is not automatically synced to cloud backups. In the Chrome extension, browser sync storage is disabled.</p>
+
+    <h2>3. Direct Store Connections &amp; Cookies</h2>
+    <p>When you search or sign in to a supported store (such as Amazon India, Swiggy Instamart, Zepto, Blinkit, or Flipkart), BestBag connects directly over HTTPS from your device to that store's website using Android's system WebView or your Chrome browser session. Any account sign-in or location cookies you create live exclusively between your device and the respective retailer under that retailer's own privacy policy.</p>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <p>Because BestBag holds no remote copy of your information, you have full control over retention at all times:</p>
+    <ul>
+      <li><strong>Android app:</strong> Delete all local settings, search history, stored PIN codes, and WebView cookies at any time via <em>Android Settings → Apps → BestBag → Storage → Clear data</em>, or by uninstalling the app.</li>
+      <li><strong>Chrome extension:</strong> Remove all stored preferences and comparisons by clearing the extension's data or removing BestBag from <code>chrome://extensions</code>.</li>
+    </ul>
+
+    <h2>5. Children's Privacy</h2>
+    <p>BestBag is intended for users aged 13 and older and is not directed at children under 13.</p>
+
+    <h2>6. Contact</h2>
+    <p>If you have privacy questions, please contact the developer via the support email listed on the Google Play Store listing for <strong>BestBag</strong>.</p>
+  </main>
+</body>
+</html>

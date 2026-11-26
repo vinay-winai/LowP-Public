@@ -9,8 +9,8 @@
     const allowed = `https://github.com/${repo}/releases/download/`;
     const find = predicate => assets.find(asset => typeof asset.name === 'string' && predicate(asset.name) && typeof asset.browser_download_url === 'string' && asset.browser_download_url.startsWith(allowed));
     const downloads = {
-      android: find(name => /^LowP.*\.apk$/i.test(name)),
-      chrome: find(name => /^LowP-Chrome-Extension.*\.zip$/i.test(name)),
+      android: find(name => /^(?:BestBag|LowP).*\.apk$/i.test(name)),
+      chrome: find(name => /^BestBag-Chrome-Extension.*\.zip$/i.test(name)),
       checksums: find(name => name === 'SHA256SUMS.txt')
     };
     for (const [platform, asset] of Object.entries(downloads)) {
