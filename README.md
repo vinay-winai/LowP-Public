@@ -8,13 +8,13 @@ Hunt the lowest price with privacy. Price comparison across popular stores, runn
 
 The 1 minute 9 second demo includes everyday search plus optional Beta features: basket totals, choosing another product, and saved discounts and cashback milestones.
 
-[![Watch BestBag demo](docs/assets/promo-poster.jpg)](docs/assets/BestBag-Promo-With-Beta-landscape.mp4)
+[![Watch BestBag demo](docs/assets/promo-poster.jpg)](https://wisesloth.pages.dev/LowP-Public/assets/BestBag-Promo-With-Beta-landscape.mp4)
 
-[Download portrait video](docs/assets/BestBag-Promo-With-Beta-portrait.mp4) · [Watch landscape version](docs/assets/BestBag-Promo-With-Beta-landscape.mp4)
+[Download portrait video](https://wisesloth.pages.dev/LowP-Public/assets/BestBag-Promo-With-Beta-portrait.mp4) · [Watch landscape version](https://wisesloth.pages.dev/LowP-Public/assets/BestBag-Promo-With-Beta-landscape.mp4)
 
 ## Downloads
 
-- [Download BestBag Chrome extension v0.4.0](docs/downloads/BestBag-Chrome-Extension-v0.4.0.zip)
+- [Download BestBag Chrome extension v0.4.0](https://wisesloth.pages.dev/LowP-Public/downloads/BestBag-Chrome-Extension-v0.4.0.zip)
 - [Download standalone Android APK (v2026.10.24)](https://github.com/vinay-winai/LowP-Public/releases/download/v2026.10.24/LowP_oct_24_26.apk)
 - [Release notes and all downloads](https://github.com/vinay-winai/LowP-Public/releases/tag/v2026.10.24)
 - [SHA-256 checksums](https://github.com/vinay-winai/LowP-Public/releases/download/v2026.10.24/SHA256SUMS.txt)
